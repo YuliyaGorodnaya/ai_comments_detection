@@ -1,0 +1,27 @@
+# --- FastAPI ---
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+
+# --- Telegram bot ---
+aiogram==3.4.1
+aiohttp==3.9.3
+
+# --- ML ---
+scikit-learn==1.3.2
+pandas==2.2.1
+numpy==1.26.4
+joblib==1.3.2
+
+# --- Transformers (без torch!) ---
+transformers==4.38.2
+
+# --- Excel ---
+openpyxl==3.1.2
+
+# --- PostgreSQL ---
+asyncpg==0.29.0
+SQLAlchemy==2.0.28
+
+# --- Прочее ---
+pydantic==2.6.4
+python-dotenv==1.0.1
